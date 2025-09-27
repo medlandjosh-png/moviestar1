@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1, viewport-fit=cover"
+  />
+  <title>Movie Star — Phase 6</title>
+  <link rel="stylesheet" href="styles.css?v=8" />
+</head>
+<body>
+  <header class="wrap">
+    <h1>? Movie Star • Phase 6</h1>
+    <p class="muted">Difficulty, save slots, awards, summary. Audition-first flow.</p>
+  </header>
+
+  <main class="wrap grid">
+    <!-- LEFT COLUMN -->
+    <section class="card">
+      <h2>Stats</h2>
+      <div class="stats">
+        <div><span class="k">Age</span><span id="age">0</span></div>
+        <div><span class="k">Week</span><span id="week">1</span></div>
+        <div><span class="k">Fame</span><span id="fame">C</span></div>
+        <div><span class="k">Cash</span><span id="cash">$0</span></div>
+        <div><span class="k">Energy</span><span id="energy">0/0</span></div>
+        <div><span class="k">Burnout</span><span id="burnout">0%</span></div>
+        <div><span class="k">Work Slots</span><span id="slots">1</span></div>
+        <div><span class="k">Producer Rep</span><span id="prodRep">0</span></div>
+        <div class="full"><span class="k">Skills</span><span id="skills">Act 0 • Cha 0 • Disc 0</span></div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Settings & Saves</h2>
+      <div class="row">
+        <label for="diffSel" class="k">Difficulty</label>
+        <select id="diffSel">
+          <option>Easy</option>
+          <option selected>Normal</option>
+          <option>Hard</option>
+        </select>
+      </div>
+      <div class="row gap">
+        <button id="save1">Save Slot 1</button>
+        <button id="save2">Save Slot 2</button>
+        <button id="save3">Save Slot 3</button>
+      </div>
+      <div class="row gap">
+        <button id="load1">Load 1</button>
+        <button id="load2">Load 2</button>
+        <button id="load3">Load 3</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Actions</h2>
+      <div class="row gap">
+        <button id="gen">Generate Auditions</button>
+        <button id="advance">Advance Week</button>
+        <button id="vacay1">Vacation 1w</button>
+        <button id="vacay4">Vacation 4w</button>
+        <button id="reset" class="danger">Reset</button>
+      </div>
+      <p class="muted small">Theatre is exclusive; commercials can overlap.</p>
+    </section>
+
+    <section class="card">
+      <h2>Auditions & Offers</h2>
+      <div id="offers" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Producing</h2>
+      <div class="small muted">Scout deals, invest, and collect residuals from hits.</div>
+      <div id="prod" class="list"></div>
+      <h3>Active Productions</h3>
+      <div id="prodActive" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Relationships</h2>
+      <div id="rels" class="list"></div>
+    </section>
+
+    <!-- RIGHT COLUMN -->
+    <section class="card">
+      <h2>Active Work</h2>
+      <div id="active" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Real Estate</h2>
+      <div class="small muted">Owned</div>
+      <div id="props" class="list"></div>
+      <div id="sale" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>PR & Scandals</h2>
+      <div class="row">
+        <button id="btnHirePub">Hire Publicist</button>
+        <span class="muted small">Helps reduce scandal severity</span>
+      </div>
+      <div id="scandals" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Awards</h2>
+      <div id="awardsBox" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Career Summary</h2>
+      <div id="summaryBox" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Events</h2>
+      <div id="events" class="list"></div>
+    </section>
+
+    <section class="card">
+      <h2>Log</h2>
+      <pre id="log" class="log"></pre>
+    </section>
+  </main>
+
+  <!-- Cache-busted scripts -->
+  <script type="module" src="js/main.js?v=8"></script>
+  <script src="js/mobile.js?v=8" defer></script>
+</body>
+</html>

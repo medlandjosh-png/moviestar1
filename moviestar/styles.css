@@ -1,0 +1,85 @@
+/* —— Global, readable dark theme with safe font —— */
+:root{
+  --bg: #0f1116;
+  --card: #171a21;
+  --text: #e9ecf1;
+  --muted: #aeb6c2;
+  --line: #2a2f3a;
+  --btn: #242a35;
+  --btn-line: #3a4150;
+  --btn-hover: #2b3341;
+  --danger: #8b2d2d;
+}
+*{ box-sizing:border-box; }
+html, body{
+  margin:0; padding:0;
+  background:var(--bg);
+  color:var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+.wrap{ width:min(1100px, 92vw); margin:20px auto; }
+h1,h2,h3{ margin:0 0 10px; font-weight:700; }
+h1{ font-size:22px; }
+h2{ font-size:18px; }
+h3{ font-size:15px; }
+
+.muted{ color:var(--muted); }
+.small{ font-size:12px; }
+
+/* —— Layout —— */
+.grid{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:14px;
+}
+@media (max-width: 900px){
+  .grid{ grid-template-columns: 1fr; }
+}
+
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:10px;
+  padding:12px;
+}
+
+.stats{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:8px 12px;
+}
+.stats .full{ grid-column: 1 / -1; }
+.k{ color:var(--muted); margin-right:6px; }
+
+/* —— Lists —— */
+.list{ display:flex; flex-direction:column; gap:10px; }
+.slot{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:10px; border:1px solid var(--line); border-radius:10px;
+  background:#1b202a;
+}
+.title{ font-weight:700; }
+pre.log{
+  background:#0d1118; border:1px solid var(--line); border-radius:8px;
+  padding:10px; max-height:200px; overflow:auto; white-space:pre-wrap;
+}
+
+/* —— Rows / buttons —— */
+.row{ display:flex; align-items:center; gap:10px; margin:10px 0; }
+.gap{ gap:10px; flex-wrap:wrap; }
+
+button, select{
+  background:var(--btn);
+  color:var(--text);
+  border:1px solid var(--btn-line);
+  border-radius:8px;
+  padding:8px 10px;
+  cursor:pointer;
+  font-size:14px;
+}
+button:hover{ background:var(--btn-hover); }
+button.danger{ background:var(--danger); border-color:#b34a4a; }
+
+label.k{ min-width:90px; display:inline-block; }
